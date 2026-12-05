@@ -1,56 +1,27 @@
- # Metric Synchronization (Gc = ±1.0857) Across High-Redshift JWST Active Galactic Nuclei and Euclid DR1-Foundation Strong-Lensing Catalogs
-**Scale-Invariant Metric Synchronization for Euclid DR1 ECLIPSE Strong Lensing & Hubble Tension**
+# Project Metric Link (`ghostriderzao/project-metric-link`)
 
-* **Author:** Michael James Gross
-* **Primary Archive:** [DOI: 10.5281/zenodo.24182514](https://doi.org/10.5281/zenodo.24182514)
-* **Core Constants:** $G_c = \pm 1.0857$ | $|\det M| = 1.1787$ | $\delta = 0.1787$
+Simulation pipelines, operator definitions, and empirical validation scripts for the **Temporal Primacy / Metric Synchronization** framework centered on the dimensionless synchronization constant $|G_c| = 1.0857$ ($G_c = \pm 1.0857$, reciprocal $0.9208$, matrix determinant $\det M = -1.1787$, residual $\Delta = |G_c|^2 - 1 = 0.1787$).
 
-## Key Operators
-* **Einstein Radius Residual Offset:** $\Delta \theta_E / \theta_E = 0.1787 \left(\frac{z_s - z_l}{1 + z_s}\right)$
-* **Hubble Constant Synchronization:** $H'_0 = G_c \cdot H_0 = 1.0857 \times 67.36 = 73.13\text{ km/s/Mpc}$
+## Repository Contents
 
+- **`sync_operators.py`**: Core dimensionless synchronization operator matrices and residual verification routines.
+- **`euclid_dr1_pipeline.py`**: Strong-lensing catalog analysis pipeline for Euclid DR1-Foundation.
+- **`bao_shear_pipeline.py`**: Baryon Acoustic Oscillation (BAO) sound horizon rescaling ($147.09\text{ Mpc} \rightarrow 135.48\text{ Mpc}$) and cosmic shear predictions.
+- **`dspl_lensing_ratio.py`**: Double-Source-Plane Lens (DSPL) Einstein-radius ratio evaluation.
+- **`silicon_timing_sim.py`**: Semiconductor timing closure (DDR5/HBM), quantum error correction (CPMG/XY8) decoupling thresholds, and silicon photonics simulation.
+- **`qkd_sync_sim.py`**: Metric-synchronized BB84 optical channel gating, $\Delta = 0.1787$ time-shift residual detection, and hybrid CNSA 2.0 (`ML-KEM-1024` + `SHA-384`) key derivation simulation.
 
+## Associated Zenodo Preprints & Archives
 
-**Author:** Michael James Gross  
-**Primary Archive / DOI:** `https://doi.org/10.5281/zenodo.24182514` (Continuum: 110 Zenodo DOIs & OSF #108)
+1. **JWST AGN & Euclid DR1-Foundation Strong Lensing (2026-11-13):**  
+   Gross, M. J. (2026). *Metric Synchronization ($G_c = \pm 1.0857$) Across High-Redshift JWST Active Galactic Nuclei and Euclid DR1-Foundation Strong-Lensing Catalogs*. Zenodo. https://doi.org/10.5281/zenodo.24182514
+2. **Baryon Acoustic Oscillation Rescaling (2026-11-29 / v2 2026-12-01):**  
+   Gross, M. J. (2026). *Metric Synchronization and Baryon Acoustic Oscillation (BAO) Rescaling Under Temporal Primacy ($G_c = \pm 1.0857$)*. Zenodo. https://doi.org/10.5281/zenodo.24640749
+3. **Semiconductor Timing Closure & Quantum Decoherence (2026-12-02):**  
+   Gross, M. J. (2026). *Semiconductor Timing Closure, Quantum State Decoherence, and Silicon Architecture Under a Dimensionless Metric Synchronization Constant ($G_c = \pm 1.0857$)*. Zenodo. https://doi.org/10.5281/zenodo.24757569 (v2: https://doi.org/10.5281/zenodo.24764490)
+4. **Metric-Synchronized QKD & Hybrid CNSA 2.0 Key Derivation (2026-12-05):**  
+   Gross, M. J. (2026). *Metric-Synchronized Quantum Key Distribution and Hybrid CNSA 2.0 Key Derivation Under a Dimensionless Synchronization Constant ($G_c = \pm 1.0857$)*. Zenodo. https://doi.org/10.5281/zenodo.24877062
 
-## Overview
-Unscaled past-light-cone measurements compress proper evolutionary intervals and distort kinematic mass estimators across high-redshift observations. This repository provides the executable coordinate transformation operators for the Metric Synchronization framework anchored on:
-
-* **Fundamental Scaling Constant:** `G_c = ±1.0857` (Reciprocal: `0.92106` / `0.9208`)
-* **Second-Order Metric Determinant:** `|det M| = G_c^2 = 1.1787`
-* **Dimensionless Metric Offset:** `delta = |det M| - 1 = 0.1787`
-
-## Key Quantitative Results
-1. **Temporal Interval Rescaling (`Δt' = G_c * Δt`):** Expands a `450 Myr` unscaled window (`GHZ9`, `z = 10.4`) to `488.565 Myr`, yielding an exact `exp(0.857) = 2.3561x` Salpeter accretion mass multiplier at fixed radiative efficiency (`ε = 0.10`) and removing the need for direct-collapse black hole seeds.
-2. **Virial Mass De-Biasing (`M_BH ∝ v^2 R / G`):** Corrects the `(1 + delta) * G_c = 1.2797` metric projection factor, reducing inferred black hole masses by `21.86%` (`M_BH,proper = 0.7814 * M_BH,obs`) and compressing `M_BH / M_*` ratios in `Abell2744-QSO1` by `33.70%`.
-3. **Proper Spatial & Hubble Mapping (`Nāpōwawāʻenakaulua` / `J1602+4228AB`):** Maps the `18,100 ly` (`5.56 pkpc`) separation to `19,651.17 ly` (first order) and `21,334.47 ly` (second order), with `H'_0 = G_c * H_0 = 76.00 km/s/Mpc` (`16,671.27 ly`).
-4. **Euclid DR1-Foundation Benchmarks (Nov 12, 2026 Release):**
-   * Differential Einstein radius offset in ECLIPSE strong lenses: `Δθ_E / θ_E = 0.1787 * ((z_s - z_l) / (1 + z_s))` (`+8.94%` at `z_l = 0.5, z_s = 2.0`).
-   * Discrete clustering multiples at `1.0857` and `1.1787` in high-redshift dual quasar separations.
-   * Spectroscopic BAO standard-ruler scaling (`H(z) * D_A(z)`) across `0.9 < z < 1.8`.
-
-## Usage
-## Repository Modules & Usage
-
-All scripts run with standard Python 3 (zero external dependencies required):
-
-1. `sync_operators.py` — Core metric invariants ($G_c = \pm 1.0857$, $|\det M| = 1.1787$, $\delta = 0.1787$), JWST black hole temporal/virial de-biasing (`GHZ9`, `Abell2744-QSO1`), and proper spatial mapping (`J1602+4228AB`).
-2. `euclid_dr1_pipeline.py` — Live Euclid DR1-Foundation ECLIPSE strong-lens extraction and $\chi^2$ residual scoring.
-3. `dspl_lensing_ratio.py` — Double-source-plane lens (DSPL) inner-to-outer Einstein radius ratio ($\theta_{E,1}/\theta_{E,2}$) shift for the 84 DR1 DSPL candidates (`arXiv:2611.20166`).
-4. `bao_shear_pipeline.py` — 3D spectroscopic BAO Alcock-Paczynski scaling ($0.9 < z < 1.8$) and cosmic shear $S_8$ transformation for Euclid DR1 Complete.
-## Citation
-
-If you use these Metric Synchronization operators or the Euclid DR1 residual pipeline in your analysis, please cite:
-
-```bibtex
-@software{gross_2026_metric_link,
-  author       = {Gross, Michael James},
-  title        = {{project-metric-link: Metric Synchronization Operators and Euclid DR1 Residual Pipeline}},
-  month        = nov,
-  year         = 2026,
-  publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.24182514},
-  url          = {[https://doi.org/10.5281/zenodo.24182514](https://doi.org/10.5281/zenodo.24182514)},
-  note         = {GitHub repository: [https://github.com/ghostriderzao/project-metric-link](https://github.com/ghostriderzao/project-metric-link)}
-}
+- **OSF Archive:** Deposit #108 (*Universal Constants as Metric Synchronization Nodes*)
+- **NLM Dataset Catalog:** Record `0002985399` (`10.5281/zenodo.19770717`)
+- **Patent Reference:** U.S. Provisional Patent Serial No. `63/990,933`
