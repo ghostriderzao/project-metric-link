@@ -10,7 +10,29 @@ repository-code: "https://github.com/ghostriderzao/project-metric-link"
 license: MIT
 date-released: 2026-11-19
 keywords:
-  - "Euclid DR1"
+  - "Euclid DR1"cff-version: 1.2.0
+message: "If you use this software or reference the Temporal Primacy / Metric Synchronization framework, please cite it using the metadata below."
+title: "project-metric-link: Metric Synchronization Pipelines and Hardware/QKD Simulations (G_c = ±1.0857)"
+authors:
+  - family-names: "Gross"
+    given-names: "Michael James"
+repository-code: "https://github.com/ghostriderzao/project-metric-link"
+license: "MIT"
+version: "1.3.0"
+date-released: "2026-12-05"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24182514"
+    description: "JWST AGN and Euclid DR1-Foundation Strong-Lensing Preprint"
+  - type: doi
+    value: "10.5281/zenodo.24640749"
+    description: "BAO Rescaling Under Temporal Primacy Preprint"
+  - type: doi
+    value: "10.5281/zenodo.24757569"
+    description: "Semiconductor Timing Closure and Quantum Decoherence Preprint"
+  - type: doi
+    value: "10.5281/zenodo.24877062"
+    description: "Metric-Synchronized QKD and Hybrid CNSA 2.0 Key Derivation Preprint"
   - "strong gravitational lensing"
   - "metric synchronization"
   - "cosmological residuals"
