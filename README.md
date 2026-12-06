@@ -24,8 +24,9 @@
 | `bao_shear_pipeline.py` | Baryon Acoustic Oscillations | `10.5281/zenodo.24640749` (Concept)<br>`10.5281/zenodo.24640750` (v1) | Tests sound-horizon rescaling (r_d = 147.09 x 0.9211 ~ 135.48 Mpc) and cosmic shear alignment. |
 | `dspl_lensing_ratio.py` | Double-Source-Plane Lensing | `10.5281/zenodo.24182514` (Concept) | Computes cosmological lens-plane distance ratios (beta) under G_c = +/- 1.0857. |
 | `silicon_timing_sim.py` | Semiconductor & QEC Hardware | `10.5281/zenodo.24757569` (Concept)<br>`10.5281/zenodo.24764490` (v2) | Models CMOS clock skew, DDR5 round-trip DQS strobe drift (Delta = 0.1787), QEC surface-code CPMG refocusing, and 2.5 / ln(10) alignment. |
-| `qkd_sync_sim.py` | Mid-Channel QKD & CNSA 2.0 | `10.5281/zenodo.24877062` | Models fiber/free-space optical phase drift (0.0857 rad), time-of-flight gates, and hybrid ML-KEM-1024 / HKDF-SHA384 key derivation. |
 | `source_qkd_sim.py` | Source-Side QKD ("Beginning") | Linked to `10.5281/zenodo.24877062` (Dec 2026 Deposit) | Models G_c^-1 basis launch pre-distortion, decoy-state intensity locking (nu / mu = Delta = 0.1787) against PNS attacks, and Delta-bounded QRNG Toeplitz extraction. |
+| `qkd_sync_sim.py` | Mid-Channel QKD & CNSA 2.0 | `10.5281/zenodo.24877062` | Models fiber/free-space optical phase drift (0.0857 rad), time-of-flight gates, and hybrid ML-KEM-1024 / HKDF-SHA384 key derivation. |
+| `end_qkd_sim.py` | End-of-Link QKD ("Post-Processing") | Linked to `10.5281/zenodo.24877062` (Dec 2026 Deposit) | Models Delta-gated QBER syndrome partitioning (10.13% noise cap), determinant-compressed Toeplitz privacy amplification, and non-transmitted endpoint residual salting (delta_t mod G_c). |
 
 ---
 
@@ -34,8 +35,9 @@ All verification modules require standard Python 3.9+ and `numpy`:
 
     pip install numpy
     python silicon_timing_sim.py
-    python qkd_sync_sim.py
     python source_qkd_sim.py
+    python qkd_sync_sim.py
+    python end_qkd_sim.py
 
 ---
 
@@ -43,4 +45,4 @@ All verification modules require standard Python 3.9+ and `numpy`:
 Each domain module defines explicit null-result boundaries:
 1. **Cosmology (Euclid DR1 / DESI):** Null result if BAO sound-horizon fits and double-source-plane lensing ratios converge on standard Lambda-CDM values (r_d ~ 147.09 Mpc) without an 8.57% / 0.9211 scaling offset.
 2. **Silicon & Transceivers:** Null result if high-speed FPGA/oscilloscope loopback measurements hold phase alignment within thermal/shot-noise bounds (<= 10^-3 UI) under symmetric 1:1 geometric trace calibration.
-3. **Quantum Key Distribution:** Null result if local optical loopbacks maintain orthogonal launch states (QBER <= 0.5%) and nominal decoy yields without G_c^-1 pre-distortion or Delta = 0.1787 intensity locking.
+3. **Quantum Key Distribution (End-to-End):** Null result if local optical loopbacks maintain orthogonal launch states (QBER <= 0.5%), nominal decoy yields, and endpoint key agreement without G_c^-1 pre-distortion, Delta = 0.1787 intensity locking, or non-transmitted endpoint residual salting.
