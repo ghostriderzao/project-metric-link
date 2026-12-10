@@ -29,7 +29,7 @@
 | `qkd_sync_sim.py` | Mid-Channel QKD & CNSA 2.0 | `10.5281/zenodo.24877062` | Models fiber/free-space optical phase drift (0.0857 rad), time-of-flight gates, and hybrid ML-KEM-1024 / HKDF-SHA384 key derivation. |
 | `end_qkd_sim.py` | End-of-Link QKD ("Post-Processing") | Linked to `10.5281/zenodo.24877062` (Dec 2026 Deposit) | Models Delta-gated QBER syndrome partitioning (10.13% noise cap), determinant-compressed Toeplitz privacy amplification, and non-transmitted endpoint residual salting (delta_t mod G_c). |
 | `bio_quantum_sync_sim.py` | Bio-Quantum Neural Interfaces | `10.5281/zenodo.25056897` (Dec 2026 Deposit) | Models cross-domain phase synchronization across millisecond neural action potentials, NV-diamond ODMR spin readout with thermal drift, and hyperspherical latent-state decoding under G_c = +/- 1.0857 and Delta = 0.1787. |
-| `neuralese_sync_sim.py` | Multi-Agent Latent Communication ("Neuralese") | `10.5281/zenodo.XXXXXXX` (Dec 2026 Deposit) | Models G_c^-1 / G_c contractive gain gating across heterogeneous agent relays, Delta = 0.1787 round-trip echo verification prior to KV-cache ingestion, and |det M| = 1.1787 subspace separation. |
+| `neuralese_sync_sim.py` | Multi-Agent Latent Communication ("Neuralese") | `10.5281/zenodo.25060502.` (Dec 2026 Deposit) | Models G_c^-1 / G_c contractive gain gating across heterogeneous agent relays, Delta = 0.1787 round-trip echo verification prior to KV-cache ingestion, and |det M| = 1.1787 subspace separation. |
 
 ---
 
