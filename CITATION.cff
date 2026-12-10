@@ -6,7 +6,7 @@ authors:
     given-names: "Michael James"
 repository-code: "https://github.com/ghostriderzao/project-metric-link"
 license: "MIT"
-version: "1.4.0"
+version: "1.5.0"
 date-released: "2026-12-10"
 identifiers:
   - type: doi
@@ -19,3 +19,5 @@ identifiers:
     value: "10.5281/zenodo.24877062"
   - type: doi
     value: "10.5281/zenodo.25056897"
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"
