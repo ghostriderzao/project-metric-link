@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+.cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "project-metric-link"
 authors:
@@ -6,8 +6,8 @@ authors:
     given-names: "Michael James"
 repository-code: "https://github.com/ghostriderzao/project-metric-link"
 license: "MIT"
-version: "1.3.0"
-date-released: "2026-12-05"
+version: "1.4.0"
+date-released: "2026-12-10"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24182514"
@@ -17,3 +17,5 @@ identifiers:
     value: "10.5281/zenodo.24757569"
   - type: doi
     value: "10.5281/zenodo.24877062"
+  - type: doi
+    value: "10.5281/zenodo.25056897"
