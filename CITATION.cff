@@ -4,7 +4,7 @@ title: "project-metric-link"
 authors:
   - family-names: "Gross"
     given-names: "Michael James"
-repository-code: "https://github.com/ghostriderzao/project-metric-link"
+repository-code: "https://github.com"
 license: "MIT"
 version: "1.5.0"
 date-released: "2026-12-10"
@@ -20,4 +20,4 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25056897"
   - type: doi
-    value: "10.5281/zenodo.25060502."
+    value: "10.5281/zenodo.25060502"
