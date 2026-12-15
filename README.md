@@ -1,4 +1,4 @@
-.Project Metric Link (ghostriderzao/project-metric-link)
+Project Metric Link (ghostriderzao/project-metric-link)
 
 Author: Michael James Gross (ghostriderzao)
 U.S. Provisional Patent: Serial No. 63/990,933
