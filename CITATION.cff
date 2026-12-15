@@ -6,8 +6,8 @@ authors:
     given-names: "Michael James"
 repository-code: "https://github.com"
 license: "MIT"
-version: "1.5.0"
-date-released: "2026-12-10"
+version: "1.6.0"
+date-released: "2026-12-15"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24182514"
@@ -21,3 +21,5 @@ identifiers:
     value: "10.5281/zenodo.25056897"
   - type: doi
     value: "10.5281/zenodo.25060502"
+  - type: doi
+    value: "10.5281/zenodo.25251389"
