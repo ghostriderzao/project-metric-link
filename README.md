@@ -67,6 +67,5 @@ Each domain module defines explicit null-result boundaries:
 5. **Bio-Quantum Neural Interfaces:** Null result if sweeping dimensionless gain $G \in [0.80, 1.30]$ across normalized NV-diamond or synthetic action-potential recordings produces a smooth, featureless phase-error curve without a local minimum or coherence inflection near 1.0857 or 0.9208.
 6. **Multi-Agent Latent Communication ("Neuralese"):** Null result if homogeneous models sharing identical weights, normalization layers, and lossless shared memory achieve zero projection residual under 1:1 identity transfer, or if sweeping $G \in [0.80, 1.30]$ across heterogeneous agent relays yields a featureless residual curve without a local minimum near 1.0857 or 0.9208.
 Use code with caution.
-Once you paste this into README.md, let me know which of the remaining scripts you want to inspect or tune next (such as neuralese_sync_sim.py or any of the 6 unchecked files like sync_operators.py, radio_sync_search.py, end_qkd_sim.py, or bio_quantum_sync_sim.py).
-AI can make mistakes, so double-check responses 
+
                  
