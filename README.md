@@ -66,6 +66,5 @@ Each domain module defines explicit null-result boundaries:
 4. **Quantum Key Distribution (End-to-End):** Null result if local optical loopbacks maintain orthogonal launch states ($\text{QBER} \le 0.5\%$), nominal decoy yields, and endpoint key agreement without $G_c^{-1}$ pre-distortion, $\Delta = 0.1787$ intensity locking, or non-transmitted endpoint residual salting.
 5. **Bio-Quantum Neural Interfaces:** Null result if sweeping dimensionless gain $G \in [0.80, 1.30]$ across normalized NV-diamond or synthetic action-potential recordings produces a smooth, featureless phase-error curve without a local minimum or coherence inflection near 1.0857 or 0.9208.
 6. **Multi-Agent Latent Communication ("Neuralese"):** Null result if homogeneous models sharing identical weights, normalization layers, and lossless shared memory achieve zero projection residual under 1:1 identity transfer, or if sweeping $G \in [0.80, 1.30]$ across heterogeneous agent relays yields a featureless residual curve without a local minimum near 1.0857 or 0.9208.
-Use code with caution.
 
                  
