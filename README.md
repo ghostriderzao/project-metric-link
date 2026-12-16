@@ -20,7 +20,7 @@
 
 | Script | Domain | Linked Zenodo Deposit | Summary of Verification Routine |
 | :--- | :--- | :--- | :--- |
-| `sync_operators.py` | Core Mathematical Operators | `10.5281/zenodo.24182514` (Concept) | Core matrix operators, determinant invariants ($|\det M| = 1.1787$), and reciprocal scaling transforms. |
+| `sync_operators.py` | Core Mathematical Operators | `10.5281/zenodo.24182514` (Concept) | Core matrix operators, determinant invariants (\det M| = 1.1787), and reciprocal scaling transforms. |
 | `euclid_dr1_pipeline.py` | High-z AGN & Strong Lensing | `10.5281/zenodo.24182514` (Concept)<br>`10.5281/zenodo.24182515` (v1) | Evaluates $G_c$ scaling ratios across JWST AGN catalogs and Euclid DR1-Foundation strong-lensing systems. |
 | `bao_shear_pipeline.py` | Baryon Acoustic Oscillations | `10.5281/zenodo.24640749` (Concept)<br>`10.5281/zenodo.24640750` (v1) | Tests sound-horizon rescaling ($r_d = 147.09 \times 0.9211 \approx 135.48\text{ Mpc}$) and cosmic shear alignment. |
 | `dspl_lensing_ratio.py` | Double-Source-Plane Lensing | `10.5281/zenodo.24182514` (Concept) | Computes cosmological lens-plane distance ratios ($\beta$) under $G_c = \pm 1.0857$. |
