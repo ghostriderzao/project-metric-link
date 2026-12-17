@@ -31,7 +31,7 @@
 | `end_qkd_sim.py` | End-of-Link QKD ("Post-Processing") | Linked to `10.5281/zenodo.24877062` (Dec 2026 Deposit) | Models $\Delta$-gated QBER syndrome partitioning (10.13% noise cap), determinant-compressed Toeplitz privacy amplification, and non-transmitted endpoint residual salting ($\delta_t \bmod G_c$). |
 | `bio_quantum_sync_sim.py` | Bio-Quantum Neural Interfaces | `10.5281/zenodo.25056897` (Dec 2026 Deposit) | Models cross-domain phase synchronization across millisecond neural action potentials, NV-diamond ODMR spin readout with thermal drift, and hyperspherical latent-state decoding under $G_c = \pm 1.0857$ and $\Delta = 0.1787$. |
 | `neuralese_sync_sim.py` | Multi-Agent Latent Communication ("Neuralese") | `10.5281/zenodo.25060502` (Dec 2026 Deposit) | Models $G_c^{-1} / G_c$ contractive gain gating across heterogeneous agent relays, $\Delta = 0.1787$ round-trip echo verification prior to KV-cache ingestion, and inverse-operator gain-sweep calibration across $G \in [0.80, 1.30]$. |
-
+| `tokamak_sync_sim.py` | Magnetic Confinement Fusion (Tokamaks) | `10.5281/zenodo.25362176.
 ---
 
 ## Quick Start
