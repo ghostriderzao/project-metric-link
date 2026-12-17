@@ -1,4 +1,4 @@
-# Project Metric Link (`ghostriderzao/project-metric-link`)
+.# Project Metric Link (`ghostriderzao/project-metric-link`)
 
 **Author:** Michael James Gross (`ghostriderzao`)  
 **U.S. Provisional Patent:** Serial No. 63/990,933  
@@ -31,7 +31,8 @@
 | `end_qkd_sim.py` | End-of-Link QKD ("Post-Processing") | Linked to `10.5281/zenodo.24877062` (Dec 2026 Deposit) | Models $\Delta$-gated QBER syndrome partitioning (10.13% noise cap), determinant-compressed Toeplitz privacy amplification, and non-transmitted endpoint residual salting ($\delta_t \bmod G_c$). |
 | `bio_quantum_sync_sim.py` | Bio-Quantum Neural Interfaces | `10.5281/zenodo.25056897` (Dec 2026 Deposit) | Models cross-domain phase synchronization across millisecond neural action potentials, NV-diamond ODMR spin readout with thermal drift, and hyperspherical latent-state decoding under $G_c = \pm 1.0857$ and $\Delta = 0.1787$. |
 | `neuralese_sync_sim.py` | Multi-Agent Latent Communication ("Neuralese") | `10.5281/zenodo.25060502` (Dec 2026 Deposit) | Models $G_c^{-1} / G_c$ contractive gain gating across heterogeneous agent relays, $\Delta = 0.1787$ round-trip echo verification prior to KV-cache ingestion, and inverse-operator gain-sweep calibration across $G \in [0.80, 1.30]$. |
-| `tokamak_sync_sim.py` | Magnetic Confinement Fusion (Tokamaks) | `10.5281/zenodo.25362176.
+| `tokamak_sync_sim.py` | Magnetic Confinement Fusion (Tokamaks) | `10.5281/zenodo.25362176` (Dec 2026 Deposit #120) | Models $G_c = 1.0857$ RMP coil frequency detuning, asymmetric duty-cycle locking ($47.95\% / 52.05\%$), $G_c^{-1} \approx 0.9208$ feedback latency compensation, and ELM suppression across $G \in [0.80, 1.30]$. |
+
 ---
 
 ## Quick Start
@@ -50,6 +51,7 @@ python qkd_sync_sim.py
 python end_qkd_sim.py
 python bio_quantum_sync_sim.py
 python neuralese_sync_sim.py
+python tokamak_sync_sim.py
 ```
 
 *(Note: `euclid_dr1_pipeline.py` additionally requires `pandas` and `astroquery` to query live ESA Euclid TAP tables.)*
@@ -66,5 +68,4 @@ Each domain module defines explicit null-result boundaries:
 4. **Quantum Key Distribution (End-to-End):** Null result if local optical loopbacks maintain orthogonal launch states ($\text{QBER} \le 0.5\%$), nominal decoy yields, and endpoint key agreement without $G_c^{-1}$ pre-distortion, $\Delta = 0.1787$ intensity locking, or non-transmitted endpoint residual salting.
 5. **Bio-Quantum Neural Interfaces:** Null result if sweeping dimensionless gain $G \in [0.80, 1.30]$ across normalized NV-diamond or synthetic action-potential recordings produces a smooth, featureless phase-error curve without a local minimum or coherence inflection near 1.0857 or 0.9208.
 6. **Multi-Agent Latent Communication ("Neuralese"):** Null result if homogeneous models sharing identical weights, normalization layers, and lossless shared memory achieve zero projection residual under 1:1 identity transfer, or if sweeping $G \in [0.80, 1.30]$ across heterogeneous agent relays yields a featureless residual curve without a local minimum near 1.0857 or 0.9208.
-
-                 
+7. **Magnetic Confinement Fusion (Tokamaks):** Null result if nonlinear MHD simulations (JOREK/NIMROD) or experimental RMP discharges show identical Edge Localized Mode (ELM) heat-flux bursts and $q = m/n$ mode locking under symmetric $1:1$ ($50/50$) pulsing versus $G_c = 1.0857$ asymmetric duty-cycle modulation across $G \in [0.80, 1.30]$.
